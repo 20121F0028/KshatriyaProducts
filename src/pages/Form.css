@@ -1,0 +1,32 @@
+.form-page {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #43cea2, #185a9d);
+}
+
+.form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.form-card input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+}
+
+.required {
+  color: red;
+}
